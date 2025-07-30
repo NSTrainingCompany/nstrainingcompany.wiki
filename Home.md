@@ -2,7 +2,7 @@
 . Whether you are a student, a job seeker, or someone interested in building practical digital skills,[NS TRAINING](https://www.nstrainings.com/) a wide range of job-oriented IT courses in Pakistan. These courses are designed to meet the growing demands of the tech industry and provide learners with real-world knowledge.
 ________________________________________
 ## **Why Choose NS Training?**
-NS Training stands out for its focus on [skill based computer](https://www.nstrainings.com/) that helps people build careers, not just collect certificates. Here’s what makes them different:
+NS Training stands out for its focus on [skill based computer courses](https://www.nstrainings.com/) that helps people build careers, not just collect certificates. Here’s what makes them different:
 •	Trainers with real industry experience
 •	Affordable IT course fees for everyone
 •	Flexible class timings for students and working professionals
